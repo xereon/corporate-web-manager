@@ -1,0 +1,6 @@
+{
+  "name": "Corporate Portal & CMS",
+  "description": "A high-end corporate website with an integrated blog and safe admin panel for editing site pages and managing articles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
